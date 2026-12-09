@@ -1,0 +1,65 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Customer Management</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>MEHETRE CONSTRUCTION</h1>
+    <p>Customer Management System</p>
+</header>
+
+<div class="dashboard">
+
+    <h2>Add New Customer</h2>
+
+    <form id="customerForm">
+
+        <input type="text" id="name"
+        placeholder="Customer Name" required>
+
+        <input type="tel" id="mobile"
+        placeholder="Mobile Number" required>
+
+        <input type="text" id="village"
+        placeholder="Village Name" required>
+
+        <input type="text" id="address"
+        placeholder="Full Address">
+
+        <select id="work">
+            <option value="">Select Work Type</option>
+            <option>JCB Work</option>
+            <option>Pokland Work</option>
+            <option>Well Construction</option>
+        </select>
+
+        <input type="text" id="location"
+        placeholder="Project Location">
+
+        <button type="submit">Add Customer</button>
+
+    </form>
+
+    <h2>Customer Records</h2>
+
+    <input type="text" id="search"
+    placeholder="Search Customer">
+
+    <div id="customerList"></div>
+
+</div>
+
+<script src="js/customers.js"></script>
+
+</body>
+</html>
+```

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokland Calculator</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>MEHETRE CONSTRUCTION</h1>
+    <p>Pokland Working Hours Calculator</p>
+</header>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="customers.html">Customers</a>
+    <a href="jcb.html">JCB</a>
+    <a href="pokland.html">Pokland</a>
+    <a href="payments.html">Payments</a>
+</nav>
+
+<div class="dashboard">
+
+    <h2>Pokland Work Details</h2>
+
+    <form id="poklandForm">
+        <label>Customer Name</label>
+        <input type="text" id="customer" required>
+
+        <label>Work Date</label>
+        <input type="date" id="date" required>
+
+        <label>Start Time</label>
+        <input type="time" id="start" required>
+
+        <label>End Time</label>
+        <input type="time" id="end" required>
+
+        <label>Rate Per Hour (₹)</label>
+        <input type="number" id="rate" min="1" required>
+
+        <button type="submit">Calculate Payment</button>
+    </form>
+
+    <div id="result"></div>
+
+    <h2>Pokland Working Records</h2>
+    <div id="records"></div>
+
+</div>
+
+<script src="js/pokland.js"></script>
+</body>
+</html>

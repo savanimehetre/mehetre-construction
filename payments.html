@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Management</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>MEHETRE CONSTRUCTION</h1>
+    <p>Payment Management System</p>
+</header>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="customers.html">Customers</a>
+    <a href="jcb.html">JCB</a>
+    <a href="pokland.html">Pokland</a>
+    <a href="payments.html">Payments</a>
+</nav>
+
+<div class="dashboard">
+
+    <h2>Payment Summary</h2>
+
+    <div class="customer-card">
+        <h3>Total Work Amount</h3>
+        <h2 id="totalAmount">₹0</h2>
+    </div>
+
+    <div class="customer-card">
+        <h3>Total Received</h3>
+        <h2 id="receivedAmount">₹0</h2>
+    </div>
+
+    <div class="customer-card">
+        <h3>Remaining Payment</h3>
+        <h2 id="remainingAmount">₹0</h2>
+    </div>
+
+    <h2>Customer Payment Records</h2>
+
+    <div id="paymentRecords"></div>
+
+</div>
+
+<script src="js/payments.js"></script>
+
+</body>
+</html>
